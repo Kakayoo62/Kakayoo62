@@ -10,67 +10,51 @@ Localisation : Faumont, France.
 [![Suno](https://img.shields.io/badge/Suno-FD4C2A?style=flat-square)](https://suno.com/@mathon_guillaume)
 
 ---
+## 👋 À propos
 
-## 🎯 Objectif professionnel
+Développeur backend .NET / C#, je conçois des API et je fais évoluer l'architecture et la qualité technique d'applications métier.
 
-Développeur backend spécialisé .NET/C#, j’interviens principalement sur la conception d’API, l’architecture logicielle et la qualité technique des applications.
+Ce qui me motive :
+- concevoir des systèmes robustes et faciles à maintenir ;
+- améliorer les chaînes DevOps : builds, revues, qualité de code ;
+- traiter les problèmes de performance et d'architecture ;
+- accompagner techniquement les équipes.
 
-J’apprécie particulièrement :
-- la conception de systèmes robustes et maintenables,
-- l’amélioration continue des workflows DevOps,
-- les problématiques de performance et d’architecture,
-- ainsi que l’accompagnement technique des équipes.
+## 🚀 En ce moment
 
----
-
-## 🚀 Focus actuel
-
-- Architecture backend .NET & API
-- DevOps et qualité logicielle
-- IA générative appliquée au développement
+- Architecture backend .NET et conception d'API
+- Pipelines CI/CD et qualité logicielle
+- IA générative appliquée au développement : assistants de code, agents, LLM locaux
 - Création musicale assistée par IA
-- Workflows LLM locaux
 
----
+## 🛠️ Compétences
 
-## 🛠️ Compétences techniques
+| Domaine | Technologies |
+|---|---|
+| Backend & API | C#, .NET, ASP.NET Core Web API, ASP.NET MVC, WebForms |
+| Frontend | Vue.js, HTML, CSS, JavaScript |
+| Bases de données | SQL Server, PostgreSQL |
+| DevOps & qualité | Azure DevOps, pipelines CI/CD, SonarQube, Git et pull requests |
+| Outils | Visual Studio, Visual Studio Code |
+| IA | Claude, GitHub Copilot, ChatGPT, LM Studio, OpenCode |
 
-### Backend & API
-- C# / .NET
-- ASP.NET Core Web API
-- ASP.NET MVC
-- WebForms
+## 🏷️ Technologies
 
-### Frontend
-- Vue.js
-- HTML / CSS / JavaScript
+[![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
+[![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)](https://vuejs.org/)
+[![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logoColor=white)](https://www.microsoft.com/sql-server)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 
-### Bases de données
-- SQL Server
-- PostgreSQL
+[![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D4?style=flat-square&logoColor=white)](https://azure.microsoft.com/products/devops/)
+[![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)](https://www.sonarsource.com/products/sonarqube/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
 
-### DevOps & Qualité
-- Azure DevOps (VSTS)
-- CI/CD pipelines
-- SonarQube
-- Git / Pull Requests
-
-### Outils & Environnement
-- Visual Studio
-- Visual Studio Code
-- GitHub Copilot
-- Claude
-- IA générative & automatisation
-- Expérimentation autour des LLM locaux et workflows IA augmentés
-
-### 🏷️ Technologies
-
-[![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)  [![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dot-net&logoColor=white)](https://dotnet.microsoft.com/apps/aspnet)  [![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)](https://vuejs.org/)  
-[![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)](https://www.microsoft.com/sql-server) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)  
-[![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D4?style=flat-square&logo=azure-devops&logoColor=white)](https://azure.microsoft.com/services/devops/)  [![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)](https://www.sonarqube.org/)  
-[![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visual-studio&logoColor=white)](https://visualstudio.microsoft.com/)  [![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078D4?style=flat-square&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)  
-[![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/features/copilot)  [![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square)](https://claude.ai/)  [![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=flat-square&logo=openai&logoColor=white)](https://chat.openai.com/)  
-[![LM Studio](https://img.shields.io/badge/LM_Studio-111111?style=flat-square)](https://lmstudio.ai/) [![OpenCode](https://img.shields.io/badge/OpenCode-222222?style=flat-square)](https://opencode.ai/)
+[![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/)
+[![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)](https://github.com/features/copilot)
+[![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=openai&logoColor=white)](https://chatgpt.com/)
+[![LM Studio](https://img.shields.io/badge/LM%20Studio-111111?style=flat-square)](https://lmstudio.ai/)
+[![OpenCode](https://img.shields.io/badge/OpenCode-222222?style=flat-square)](https://opencode.ai/)
 
 ---
 
